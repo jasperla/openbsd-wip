@@ -4,8 +4,8 @@ COMMENT-qt=	BitTorrent client with Qt interface
 
 # for integration testing beyond 4.1.4
 
-VER=		4.1.4pl20261124
-GIT_REVISION=	e024d47a5004152739e0e714cde4d9d3eba907bf
+VER=		4.1.4pl20261130
+GIT_REVISION=	7f896d3711428e0b57e17929cf628f25a587b22b
 PKGNAME=        transmission-${VER}
 CATEGORIES=	net
 HOMEPAGE=	https://transmissionbt.com/
@@ -20,7 +20,7 @@ PERMIT_PACKAGE=	Yes
 
 DIST_TUPLE=	github transmission transmission ${GIT_REVISION} .
 DIST_TUPLE+=	github transmission dht \
-		38c9f261d9b58b76b9eaf85f84ec1b35151a1eac third-party/dht
+		107205c2ae7ec083d216822d18163f69e0473745 third-party/dht
 DIST_TUPLE+=	github transmission fast_float \
 		d7417618f93d2c47e9bbde561510f9fc8bafe003 third-party/fast_float
 DIST_TUPLE+=	github transmission fmt \
@@ -42,7 +42,7 @@ DIST_TUPLE+=	github publicsuffix list \
 DIST_TUPLE+=	github transmission libutp \
 		490874c44a2ecf914404b0a20e043c9755fff47b third-party/libutp
 DIST_TUPLE+=	github transmission miniupnp \
-		9ff3c71bfb6c7f7bf525d6bda447387de7257aff third-party/miniupnp
+		e1db7c47295d38b2b416c892779dae9afa434016 third-party/miniupnp
 DIST_TUPLE+=	github transmission rapidjson \
 		24b5e7a8b27f42fa16b96fc70aade9106cf7102f third-party/rapidjson
 DIST_TUPLE+=	github google googletest \
