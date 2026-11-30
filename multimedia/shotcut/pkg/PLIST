@@ -1320,6 +1320,7 @@ share/shotcut/qml/export-edl/package.json
 share/shotcut/qml/export-edl/rebuild.sh
 share/shotcut/qml/export-edl/test-node.js
 share/shotcut/qml/extensions/
+share/shotcut/qml/extensions/llamamodel.qml
 share/shotcut/qml/extensions/whispermodel.qml
 share/shotcut/qml/filters/
 share/shotcut/qml/filters/alpha_adjust/
@@ -1995,6 +1996,8 @@ share/shotcut/qml/scopes/audioloudness/
 share/shotcut/qml/scopes/audioloudness/audioloudnessscope.qml
 share/shotcut/qml/views/
 share/shotcut/qml/views/HdrPreview.qml
+share/shotcut/qml/views/coproducer/
+share/shotcut/qml/views/coproducer/coproducer.qml
 share/shotcut/qml/views/filter/
 share/shotcut/qml/views/filter/AttachedFilters.qml
 share/shotcut/qml/views/filter/CopyFiltersDialog.qml
