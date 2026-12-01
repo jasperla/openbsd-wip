@@ -12,7 +12,7 @@ COMMENT =	efficient AI coding agent extendable by Lua plugins
 
 GH_ACCOUNT =	tontinton
 GH_PROJECT =	maki
-GH_TAGNAME =	v0.7.3
+GH_TAGNAME =	v0.7.4
 
 # Rust crates downloaded via git
 CROSSTERM =	94ed7154e35d24a2f643c61760e1eb05b8ca9e63
@@ -37,6 +37,9 @@ MODULES =	devel/cargo
 CONFIGURE_STYLE =	cargo
 
 SEPARATE_BUILD=	Yes
+
+# Disable self update/rollback
+MAKE_ENV =	MAKI_DISABLE_UPDATE=1
 
 # Build with profile for Fat LTO: made the UI hot paths about 8% faster and the
 # binary 8% smaller
