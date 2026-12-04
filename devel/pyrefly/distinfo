@@ -413,7 +413,7 @@ SHA256 (cargo/zstd-0.14.3.tar.gz) = 2zrpv5CvbkAZe+92fu78Rq1jl0IP6HODC9heX7v7PHA=
 SHA256 (cargo/zstd-safe-7.4.0.tar.gz) = HI6gRmj13o2NUQUXFLpWDJU2UZytzbiCm7pP4q0VmwM=
 SHA256 (cargo/zstd-safe-8.2.0.tar.gz) = 3tUg8Wsp4am3ccciIhsrCgOYwjFtm7PEK0WKVBTXQ0s=
 SHA256 (cargo/zstd-sys-2.1.2+zstd.1.5.7.tar.gz) = SBranFQ7IyPLt7vbtSSRd/vwGI7ZWe0sFeSyJCHITtM=
-SHA256 (pyrefly-1.5.0.tar.gz) = h7JA4CJKMFDwP/cI771SjvUkGQeOKDjrQbY6iX6nNOY=
+SHA256 (pyrefly-1.5.2.tar.gz) = 3YrwSY7/kK6TtQ3LOd2L9WP8tbgqAQTYTxKpixn9X2s=
 SHA256 (rust-lang-backtrace-rs-df979dcf80027eb047d7bb9e0874710c15009f31.tar.gz) = RpaM0sUNmpkWscyaKTYjEAoim3yRhpeDIip/f/R78rE=
 SIZE (cargo/addr2line-0.25.1.tar.gz) = 43134
 SIZE (cargo/adler2-2.0.1.tar.gz) = 13366
@@ -830,5 +830,5 @@ SIZE (cargo/zstd-0.14.3.tar.gz) = 52615
 SIZE (cargo/zstd-safe-7.4.0.tar.gz) = 41926
 SIZE (cargo/zstd-safe-8.2.0.tar.gz) = 46799
 SIZE (cargo/zstd-sys-2.1.2+zstd.1.5.7.tar.gz) = 785774
-SIZE (pyrefly-1.5.0.tar.gz) = 33368626
+SIZE (pyrefly-1.5.2.tar.gz) = 33371426
 SIZE (rust-lang-backtrace-rs-df979dcf80027eb047d7bb9e0874710c15009f31.tar.gz) = 99194
