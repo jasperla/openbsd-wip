@@ -2,10 +2,10 @@ COMMENT =	fast Python type checker and language server
 
 GH_ACCOUNT =	astral-sh
 GH_PROJECT =	ty
-GH_TAGNAME =	1.1.0
+GH_TAGNAME =	1.2.0
 
 # Download ruff sources (sub-module in Git repository)
-RUFF_VERSION =	efac287cf3eb685e5fd7d36e0dc3175fc6ea82f6
+RUFF_VERSION =	dee82f0345a07ce404484ef0ef329e0c20c3c321
 DIST_TUPLE +=	github astral-sh ruff ${RUFF_VERSION} ruff
 
 CATEGORIES =	devel
