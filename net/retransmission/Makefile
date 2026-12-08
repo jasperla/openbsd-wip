@@ -1,11 +1,12 @@
-asset:  transmission-4.2.0-dev+r18079824a5-nightly.20261207.tar.xz
+asset:  transmission-4.2.0-dev+r9f54cc6ce6-nightly.20261208.tar.xz
+
 
 COMMENT-main=	fork of net/transmission
 COMMENT-gtk=	fork of net/transmission with GTK interfaces
 COMMENT-qt=	fork of net/transmission with Qt interface
 
-REV=		r18079824a5
-DATE=		20261207
+REV=		r9f54cc6ce6
+DATE=		20261208
 DISTNAME=	transmission-4.2.0-dev+${REV}-nightly.${DATE}
 FOLDER=		transmission-4.2.0-dev+${REV}
 
@@ -59,18 +60,18 @@ COMPILER =	base-clang ports-gcc
 
 .include <bsd.port.arch.mk>
 
-WANTLIB-common += ${COMPILER_LIBCXX} archive c crypto curl intl m miniupnpc
-WANTLIB-common += natpmp psl simdutf ssl z
+WANTLIB-main += ${COMPILER_LIBCXX} archive c crypto curl intl m miniupnpc
+WANTLIB-main += natpmp psl simdutf ssl z
 
-WANTLIB-main =	${WANTLIB-common}
+WANTLIB-gtk += ${COMPILER_LIBCXX} archive atk-1.0 atkmm-1.6 c cairo
+WANTLIB-gtk += cairo-gobject cairomm-1.0 crypto curl gdk-3 gdk_pixbuf-2.0
+WANTLIB-gtk += gdkmm-3.0 gio-2.0 giomm-2.4 glib-2.0 glibmm-2.4 gobject-2.0
+WANTLIB-gtk += gtk-3 gtkmm-3.0 harfbuzz intl m miniupnpc natpmp pango-1.0
+WANTLIB-gtk += pangocairo-1.0 pangomm-1.4 psl sigc-2.0 simdutf ssl z
 
-WANTLIB-gtk +=	${WANTLIB-common} atk-1.0 atkmm-1.6 cairo cairo-gobject
-WANTLIB-gtk +=	cairomm-1.0 gdk-3 gdk_pixbuf-2.0 gdkmm-3.0 gio-2.0
-WANTLIB-gtk +=	giomm-2.4 glib-2.0 glibmm-2.4 gobject-2.0 gtk-3 gtkmm-3.0
-WANTLIB-gtk +=	harfbuzz pango-1.0 pangocairo-1.0 pangomm-1.4 sigc-2.0
-
-WANTLIB-qt +=	${WANTLIB-common} GL Qt6Core Qt6DBus Qt6Gui Qt6Network Qt6Svg
-WANTLIB-qt +=	Qt6Widgets 
+WANTLIB-qt += ${COMPILER_LIBCXX} GL Qt6Core Qt6DBus Qt6Gui Qt6Network
+WANTLIB-qt += Qt6Svg Qt6Widgets archive c crypto curl intl m miniupnpc
+WANTLIB-qt += natpmp psl simdutf ssl z
 
 MODULES +=		devel/cmake \
 			textproc/intltool
@@ -87,6 +88,7 @@ LIB_DEPENDS-common +=	archivers/libarchive \
 LIB_DEPENDS-main =	${LIB_DEPENDS-common}
 
 LIB_DEPENDS-gtk +=	${LIB_DEPENDS-common} \
+			devel/pango \
 			x11/gtk3mm \
 			x11/gtk+3
 
