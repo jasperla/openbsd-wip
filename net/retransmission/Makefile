@@ -67,7 +67,8 @@ WANTLIB-gtk += ${COMPILER_LIBCXX} archive atk-1.0 atkmm-1.6 c cairo
 WANTLIB-gtk += cairo-gobject cairomm-1.0 crypto curl gdk-3 gdk_pixbuf-2.0
 WANTLIB-gtk += gdkmm-3.0 gio-2.0 giomm-2.4 glib-2.0 glibmm-2.4 gobject-2.0
 WANTLIB-gtk += gtk-3 gtkmm-3.0 harfbuzz intl m miniupnpc natpmp pango-1.0
-WANTLIB-gtk += pangocairo-1.0 pangomm-1.4 psl sigc-2.0 simdutf ssl z
+WANTLIB-gtk += pangocairo-1.0 pangomm-1.4 psl sigc-2.0 simdutf ssl
+WANTLIB-gtk += z
 
 WANTLIB-qt += ${COMPILER_LIBCXX} GL Qt6Core Qt6DBus Qt6Gui Qt6Network
 WANTLIB-qt += Qt6Svg Qt6Widgets archive c crypto curl intl m miniupnpc
