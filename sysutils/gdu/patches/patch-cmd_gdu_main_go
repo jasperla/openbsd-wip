@@ -1,7 +1,7 @@
 Index: cmd/gdu/main.go
 --- cmd/gdu/main.go.orig
 +++ cmd/gdu/main.go
-@@ -29,7 +29,7 @@ var (
+@@ -31,7 +31,7 @@ var (
  )
  
  var rootCmd = &cobra.Command{

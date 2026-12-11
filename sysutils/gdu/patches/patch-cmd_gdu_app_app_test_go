@@ -3,8 +3,8 @@ Disable test for version
 Index: cmd/gdu/app/app_test.go
 --- cmd/gdu/app/app_test.go.orig
 +++ cmd/gdu/app/app_test.go
-@@ -28,18 +28,6 @@ func init() {
- 	log.SetLevel(log.WarnLevel)
+@@ -23,18 +23,6 @@ func init() {
+ 	slog.SetLogLoggerLevel(slog.LevelWarn)
  }
  
 -func TestVersion(t *testing.T) {

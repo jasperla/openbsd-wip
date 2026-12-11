@@ -1,7 +1,7 @@
 COMMENT =	disk usage analyzer with console interface
 
-MODGO_MODNAME =	github.com/dundee/gdu/v5
-MODGO_VERSION =	v5.39.0
+MODGO_MODNAME =	github.com/dundee/gdu/v6
+MODGO_VERSION =	v6.0.0
 
 DISTNAME =	gdu-${MODGO_VERSION}
 
