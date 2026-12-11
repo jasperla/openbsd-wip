@@ -1,10 +1,10 @@
-asset:  transmission-4.2.0-dev+r544e463987-nightly.20261210.tar.xz
+asset:  transmission-4.2.0-dev+r16ba0e7643-nightly.20261210.tar.xz
 
 COMMENT-main=	fork of net/transmission
 COMMENT-gtk=	fork of net/transmission with GTK interfaces
 COMMENT-qt=	fork of net/transmission with Qt interface
 
-REV=		r544e463987
+REV=		r16ba0e7643
 DATE=		20261210
 DISTNAME=	transmission-4.2.0-dev+${REV}-nightly.${DATE}
 FOLDER=		transmission-4.2.0-dev+${REV}
