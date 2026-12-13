@@ -1,0 +1,17 @@
+@rcscript ${RCDIR}/etserv
+@bin bin/et
+bin/et1
+@comment bin/et1.cmd
+@bin bin/etctl
+@bin bin/etserver
+@bin bin/etterminal
+@bin bin/htm
+@bin bin/htmd
+share/bash-completion/
+share/bash-completion/completions/
+share/bash-completion/completions/et
+share/examples/eternalterminal/
+share/examples/eternalterminal/et.cfg
+share/zsh/
+share/zsh/site-functions/
+share/zsh/site-functions/_et

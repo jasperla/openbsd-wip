@@ -1,0 +1,12 @@
+Index: src/base/TcpSocketHandler.cpp
+--- src/base/TcpSocketHandler.cpp.orig
++++ src/base/TcpSocketHandler.cpp
+@@ -27,7 +27,7 @@ int TcpSocketHandler::connect(const SocketEndpoint& en
+   memset(&hints, 0, sizeof(addrinfo));
+   hints.ai_family = AF_UNSPEC;
+   hints.ai_socktype = SOCK_STREAM;
+-#if defined(__NetBSD__) || defined(__ANDROID__)
++#if defined(__NetBSD__) || defined(__OpenBSD__) || defined(__ANDROID__)
+   hints.ai_flags = (AI_CANONNAME | AI_ADDRCONFIG);
+ #else
+   hints.ai_flags = (AI_CANONNAME | AI_V4MAPPED | AI_ADDRCONFIG | AI_ALL);

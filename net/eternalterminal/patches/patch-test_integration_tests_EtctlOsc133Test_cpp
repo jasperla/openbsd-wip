@@ -1,0 +1,11 @@
+Index: test/integration_tests/EtctlOsc133Test.cpp
+--- test/integration_tests/EtctlOsc133Test.cpp.orig
++++ test/integration_tests/EtctlOsc133Test.cpp
+@@ -44,6 +44,7 @@ TEST_CASE("EtctlRunBracketMark (fish)", "[EtctlOsc133]
+ #include <util.h>
+ #elif __FreeBSD__
+ #include <libutil.h>
++#elif defined(__NetBSD__) || defined(__OpenBSD__)
+ #else
+ #include <pty.h>
+ #endif

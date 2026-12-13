@@ -1,0 +1,10 @@
+#!/bin/ksh
+
+daemon="${TRUEPREFIX}/bin/etserver --daemon"
+daemon_flags="--cfgfile ${SYSCONFDIR}/et.cfg"
+
+. /etc/rc.d/rc.subr
+
+#pexp="/usr/bin/perl -w ${daemon}${daemon_flags:+ ${daemon_flags}}"
+
+rc_cmd $1

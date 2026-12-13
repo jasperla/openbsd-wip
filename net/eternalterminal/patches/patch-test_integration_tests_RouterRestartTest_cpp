@@ -1,0 +1,11 @@
+Index: test/integration_tests/RouterRestartTest.cpp
+--- test/integration_tests/RouterRestartTest.cpp.orig
++++ test/integration_tests/RouterRestartTest.cpp
+@@ -8,6 +8,7 @@
+ #include <util.h>
+ #elif __FreeBSD__
+ #include <libutil.h>
++#elif defined(__NetBSD__) || defined(__OpenBSD__)
+ #else
+ #include <pty.h>
+ #endif

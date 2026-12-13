@@ -1,0 +1,5 @@
+et (Eternal Terminal) is a remote shell that automatically reconnects
+without interrupting the session. It uses ssh to initiate the connection
+and then switches to its own TCP-based protocol to provide a session which
+can survive network outages and IP roaming. It is somewhat similar to
+"mosh" but also supports native scrolling and tmux control mode.

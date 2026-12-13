@@ -1,0 +1,12 @@
+Index: src/htm/HtmServerUnix.cpp
+--- src/htm/HtmServerUnix.cpp.orig
++++ src/htm/HtmServerUnix.cpp
+@@ -22,7 +22,7 @@ int64_t HtmServer::controlClientPid(int fd) {
+   if (::getsockopt(fd, SOL_LOCAL, LOCAL_PEERPID, &pid, &len) == 0) {
+     return pid;
+   }
+-#elif defined(SO_PEERCRED)
++#elif !defined(__OpenBSD__) && defined(SO_PEERCRED)
+   struct ucred cred;
+   memset(&cred, 0, sizeof(cred));
+   socklen_t len = sizeof(cred);

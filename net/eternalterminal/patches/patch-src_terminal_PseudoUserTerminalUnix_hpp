@@ -1,0 +1,12 @@
+Index: src/terminal/PseudoUserTerminalUnix.hpp
+--- src/terminal/PseudoUserTerminalUnix.hpp.orig
++++ src/terminal/PseudoUserTerminalUnix.hpp
+@@ -14,7 +14,7 @@
+ #include <util.h>
+ #elif __FreeBSD__
+ #include <libutil.h>
+-#elif __NetBSD__  // do not need pty.h on NetBSD
++#elif defined(__NetBSD__) || defined(__OpenBSD__)  // do not need pty.h on NetBSD
+ #else
+ #include <pty.h>
+ #endif

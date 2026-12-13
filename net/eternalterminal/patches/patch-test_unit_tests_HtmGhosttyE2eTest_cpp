@@ -1,0 +1,12 @@
+Index: test/unit_tests/HtmGhosttyE2eTest.cpp
+--- test/unit_tests/HtmGhosttyE2eTest.cpp.orig
++++ test/unit_tests/HtmGhosttyE2eTest.cpp
+@@ -18,7 +18,7 @@
+ #include "TestHeaders.hpp"
+ 
+ #ifndef WIN32
+-#if defined(__APPLE__) || defined(__NetBSD__)
++#if defined(__APPLE__) || defined(__NetBSD__) || defined(__OpenBSD__)
+ #include <util.h>
+ #elif defined(__FreeBSD__)
+ #include <libutil.h>

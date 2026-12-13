@@ -1,0 +1,24 @@
+Index: external_imported/easyloggingpp/src/easylogging++.h
+--- external_imported/easyloggingpp/src/easylogging++.h.orig
++++ external_imported/easyloggingpp/src/easylogging++.h
+@@ -114,6 +114,11 @@
+ #else
+ #  define ELPP_OS_NETBSD 0
+ #endif
++#if (defined(__OpenBSD__))
++#  define ELPP_OS_OPENBSD 1
++#else
++#  define ELPP_OS_OPENBSD 0
++#endif
+ #if defined(__EMSCRIPTEN__)
+ #  define ELPP_OS_EMSCRIPTEN 1
+ #else
+@@ -125,7 +130,7 @@
+ #  define ELPP_OS_QNX 0
+ #endif
+ // Unix
+-#if ((ELPP_OS_LINUX || ELPP_OS_MAC || ELPP_OS_FREEBSD || ELPP_OS_NETBSD || ELPP_OS_SOLARIS || ELPP_OS_AIX || ELPP_OS_EMSCRIPTEN || ELPP_OS_QNX) && (!ELPP_OS_WINDOWS))
++#if ((ELPP_OS_LINUX || ELPP_OS_MAC || ELPP_OS_FREEBSD || ELPP_OS_NETBSD || ELPP_OS_OPENBSD || ELPP_OS_SOLARIS || ELPP_OS_AIX || ELPP_OS_EMSCRIPTEN || ELPP_OS_QNX) && (!ELPP_OS_WINDOWS))
+ #  define ELPP_OS_UNIX 1
+ #else
+ #  define ELPP_OS_UNIX 0
