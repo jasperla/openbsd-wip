@@ -1,8 +1,8 @@
 COMMENT =	texas holdem poker client, local or internet games
 
-V =		2.1.11
-DIST_TUPLE =	github pokerth pokerth 99e25e3d99013272fca724f4979cb5f8b081abf6 .
-PKGNAME =	pokerth-${V}pl20261129
+V =		2.1.12
+DIST_TUPLE =	github pokerth pokerth 47abfd5a5a4c402eb1e7c5c3f22d867b60f4fe42 .
+PKGNAME =	pokerth-${V}pl20261214
 
 CATEGORIES =	games
 
