@@ -4,8 +4,8 @@ COMMENT =	video editor
 
 V =		26.11.15
 
-DIST_TUPLE =	github mltframework shotcut 89d5bab59e40e65867af9464fd3c5313d972dda6 .
-PKGNAME =	shotcut-${V}pl20261212
+DIST_TUPLE =	github mltframework shotcut 9329691416d128086db8b6a8701ef55f363e1800 .
+PKGNAME =	shotcut-${V}pl20261215
 
 CATEGORIES =	multimedia
 
