@@ -1,7 +1,7 @@
 COMMENT =	tool to detect secrets
 
-MODGO_MODNAME =	github.com/betterleaks/betterleaks
-MODGO_VERSION =	v1.10.1
+MODGO_MODNAME =	github.com/betterleaks/betterleaks/v2
+MODGO_VERSION =	v2.0.2
 
 DISTNAME =	betterleaks-${MODGO_VERSION}
 
@@ -23,30 +23,12 @@ MODGO_LDFLAGS +=	-X ${MODGO_MODNAME}/version.Version=${MODGO_VERSION:S/v//}
 
 TEST_TARGET =	./...
 
-# Generate shell completions
-pre-install:
-	${MODGO_WORKSPACE}/bin/betterleaks completion bash \
-		> ${WRKBUILD}/betterleaks.bash
-	${MODGO_WORKSPACE}/bin/betterleaks completion fish \
-		> ${WRKBUILD}/betterleaks.fish
-	${MODGO_WORKSPACE}/bin/betterleaks completion zsh \
-		> ${WRKBUILD}/betterleaks.zsh
-
+# No more shell completions for v2
+# See issue https://github.com/betterleaks/betterleaks/issues/677
 post-install:
 	 ${INSTALL_DATA_DIR} ${PREFIX}/share/examples/betterleaks
 	 ${INSTALL_DATA} ${WRKSRC}/config/betterleaks.toml \
 		 ${PREFIX}/share/examples/betterleaks/
-
-	${INSTALL_DATA_DIR} \
-		${PREFIX}/share/bash-completion/completions \
-		${PREFIX}/share/fish/vendor_completions.d \
-		${PREFIX}/share/zsh/site-functions
-	${INSTALL_DATA} ${WRKBUILD}/betterleaks.bash \
-		${PREFIX}/share/bash-completion/completions/betterleaks
-	${INSTALL_DATA} ${WRKBUILD}/betterleaks.fish \
-		${PREFIX}/share/fish/vendor_completions.d/betterleaks.fish
-	${INSTALL_DATA} ${WRKBUILD}/betterleaks.zsh \
-		${PREFIX}/share/zsh/site-functions/_betterleaks
 
 .include "modules.inc"
 
