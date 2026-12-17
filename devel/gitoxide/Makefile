@@ -1,18 +1,13 @@
 # ring-v0.17 does not support sparc64
 NOT_FOR_ARCHS =	sparc64
 
-# aws-lc-sys has constants in .text
-# https://github.com/awslabs/s2n-bignum/pull/242
-# aws-lc-rs has old Keccak perlasm
-.if ${MACHINE_ARCH} == "amd64" || ${MACHINE_ARCH} == "aarch64"
-USE_NOEXECONLY =	Yes
-.endif
-
 COMMENT =	idiomatic, lean, fast & safe pure Rust implementation of Git
 
 GH_ACCOUNT =	Byron
 GH_PROJECT =	gitoxide
 GH_TAGNAME =	v0.62.0
+
+REVISION =	0
 
 CATEGORIES =	devel
 
