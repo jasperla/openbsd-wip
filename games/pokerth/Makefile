@@ -1,8 +1,8 @@
 COMMENT =	texas holdem poker client, local or internet games
 
 V =		2.1.12
-DIST_TUPLE =	github pokerth pokerth 47abfd5a5a4c402eb1e7c5c3f22d867b60f4fe42 .
-PKGNAME =	pokerth-${V}pl20261214
+DIST_TUPLE =	github pokerth pokerth 0155543593f38ee9f9a1bf48cd28787f688219b0 .
+PKGNAME =	pokerth-${V}pl20261217
 
 CATEGORIES =	games
 
@@ -67,5 +67,6 @@ RUN_DEPENDS +=	multimedia/pipewire/pipewire,-main
 
 pre-build:
 	${SUBST_CMD} ${WRKSRC}/pokerth.desktop ${WRKSRC}/pokerth_qml.desktop
+	${SUBST_CMD} ${WRKSRC}/src/gui/qt6-qml/pokerth.qml
 
 .include <bsd.port.mk>
