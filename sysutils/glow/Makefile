@@ -1,7 +1,7 @@
 COMMENT =	terminal based markdown reader
 
 MODGO_MODNAME =	charm.land/glow/v3
-MODGO_VERSION =	v3.0.0
+MODGO_VERSION =	v3.1.0
 
 DISTNAME =	glow-${MODGO_VERSION}
 
