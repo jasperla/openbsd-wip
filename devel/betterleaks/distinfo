@@ -1,4 +1,4 @@
-SHA256 (betterleaks-v2.0.2.zip) = BEDGR4nIUXAGe+Rb9DJ8XXouKeYcSegelivnx2GXLGg=
+SHA256 (betterleaks-v2.0.3.zip) = 97c2FoidAJ1X8HsME1nbTsn4OE/koYfzvAecrbgChxg=
 SHA256 (go_modules/cel.dev/expr/@v/v0.24.0.mod) = wMexfwVuWHervPsGdEz1I4y5oLChoI4ThM8mhaIhFNE=
 SHA256 (go_modules/cel.dev/expr/@v/v0.24.0.zip) = RFYYkxUTMTa3K/tAMS1zHIlXzOOKKAesIdCfUVglm7c=
 SHA256 (go_modules/cloud.google.com/go/@v/v0.121.6.mod) = c90XEwguvCf+oC0LwIcBdm+QeiJXXZETpfxnrYa4Bm8=
@@ -412,7 +412,7 @@ SHA256 (go_modules/gopkg.in/yaml.v3/@v/v3.0.1.mod) = IVeYYKIDBvz0OxvSNNH7oxlJnHd
 SHA256 (go_modules/gopkg.in/yaml.v3/@v/v3.0.1.zip) = qrj7xOYwDqCOav4crqGKIckMefSJ9SxT4vIEMfGpoBU=
 SHA256 (go_modules/gotest.tools/v3/@v/v3.5.2.mod) = 6TU82IDTmK+qywulThJXUhO5dfPNeZHXtCqjv+X2+dY=
 SHA256 (go_modules/gotest.tools/v3/@v/v3.5.2.zip) = 18QK4TXko03unKSEetGCCPE4hHch5pNke4lyWSh6HUs=
-SIZE (betterleaks-v2.0.2.zip) = 3221858
+SIZE (betterleaks-v2.0.3.zip) = 3228597
 SIZE (go_modules/cel.dev/expr/@v/v0.24.0.mod) = 231
 SIZE (go_modules/cel.dev/expr/@v/v0.24.0.zip) = 269497
 SIZE (go_modules/cloud.google.com/go/@v/v0.121.6.mod) = 2733

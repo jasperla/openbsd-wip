@@ -1,7 +1,7 @@
 COMMENT =	tool to detect secrets
 
 MODGO_MODNAME =	github.com/betterleaks/betterleaks/v2
-MODGO_VERSION =	v2.0.2
+MODGO_VERSION =	v2.0.3
 
 DISTNAME =	betterleaks-${MODGO_VERSION}
 
