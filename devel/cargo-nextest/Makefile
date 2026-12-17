@@ -1,6 +1,9 @@
 # ring-v0.17 does not support this arch
 NOT_FOR_ARCHS =		sparc64
 
+# TODO: remove this workaround with aws-lc-rs >= v1.19.0
+# and aws-lc-sys >= v0.47.0
+
 # aws-lc-sys has constants in .text
 # https://github.com/awslabs/s2n-bignum/pull/242
 # aws-lc-rs has old Keccak perlasm
@@ -10,7 +13,7 @@ USE_NOEXECONLY =	Yes
 
 COMMENT =	next-generation test runner for Rust
 
-VERSION =	0.9.152
+VERSION =	0.9.154
 
 DISTNAME =	cargo-nextest-${VERSION}
 
