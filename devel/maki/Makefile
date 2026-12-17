@@ -1,18 +1,13 @@
 # ring-v0.17 does not support this arch
 NOT_FOR_ARCHS =	sparc64
 
-# aws-lc-sys has constants in .text
-# https://github.com/awslabs/s2n-bignum/pull/242
-# aws-lc-rs has old Keccak perlasm
-.if ${MACHINE_ARCH} == "amd64" || ${MACHINE_ARCH} == "aarch64"
-USE_NOEXECONLY=	Yes
-.endif
-
 COMMENT =	efficient AI coding agent extendable by Lua plugins
 
 GH_ACCOUNT =	tontinton
 GH_PROJECT =	maki
 GH_TAGNAME =	v0.7.4
+
+REVISION =	0
 
 # Rust crates downloaded via git
 CROSSTERM =	94ed7154e35d24a2f643c61760e1eb05b8ca9e63
@@ -36,10 +31,12 @@ MODULES =	devel/cargo
 
 CONFIGURE_STYLE =	cargo
 
+RUN_DEPENDS =	shells/bash
+
 SEPARATE_BUILD=	Yes
 
 # Disable self update/rollback
-MAKE_ENV =	MAKI_DISABLE_UPDATE=1
+MAKE_ENV +=	MAKI_DISABLE_UPDATE=1
 
 # Build with profile for Fat LTO: made the UI hot paths about 8% faster and the
 # binary 8% smaller
