@@ -10,8 +10,8 @@ COMMENT=	Code::Blocks C/C++ IDE
 #
 #EXTRACT_SUFX=	.tar.xz
 
-DIST_TUPLE =    github jggimi codeblocks dde76d71a86ebb4701f66279f9866511dfbcc648 .
-SVN_REV = 	14088
+DIST_TUPLE =    github jggimi codeblocks 51bf385f56516bddf2dd30422f7f4424330188b8 .
+SVN_REV = 	14092
 SUBST_VARS +=	SVN_REV
 V =             25.03pl${SVN_REV}
 PKGNAME =       codeblocks-${V}
