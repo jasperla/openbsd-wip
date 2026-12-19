@@ -1,12 +1,14 @@
 MODGO_MODULES =	\
 	charm.land/bubbles/v2				 v2.0.0 \
-	charm.land/bubbletea/v2				 v2.0.2 \
+	charm.land/bubbletea/v2				 v2.1.2 \
 	charm.land/glamour/v2				 v2.0.0 \
 	charm.land/lipgloss/v2				 v2.0.1 \
 	charm.land/log/v2				 v2.0.0 \
 	cloud.google.com/go/compute			 v1.20.1 \
 	cloud.google.com/go/compute/metadata		 v0.2.3 \
 	dario.cat/mergo					 v1.0.2 \
+	getsteep.dev/steep				 v0.0.0-alpha.20 \
+	getsteep.dev/steep/reel				 v0.0.0-alpha.20 \
 	git.sr.ht/~jackmordaunt/go-toast		 v1.1.2 \
 	github.com/!alec!aivazis/survey/v2		 v2.3.7 \
 	github.com/!make!now!just/heredoc		 v1.0.0 \
@@ -19,23 +21,25 @@ MODGO_MODULES =	\
 	github.com/atotto/clipboard			 v0.1.4 \
 	github.com/aymanbagabas/git-module		 v1.8.4-0.20231101154130-8d27204ac6d2 \
 	github.com/aymanbagabas/go-osc52/v2		 v2.0.1 \
-	github.com/aymanbagabas/go-udiff		 v0.4.1 \
+	github.com/aymanbagabas/go-udiff		 v0.4.2 \
 	github.com/aymerick/douceur			 v0.2.0 \
-	github.com/bits-and-blooms/bitset		 v1.24.4 \
-	github.com/charmbracelet/colorprofile		 v0.4.2 \
+	github.com/bits-and-blooms/bitset		 v1.24.6 \
+	github.com/charmbracelet/colorprofile		 v0.4.3 \
 	github.com/charmbracelet/fang			 v1.0.0 \
 	github.com/charmbracelet/glamour		 v0.9.2-0.20250319212134-549f544650e3 \
 	github.com/charmbracelet/harmonica		 v0.2.0 \
 	github.com/charmbracelet/lipgloss		 v1.1.1-0.20250319133953-166f707985bc \
-	github.com/charmbracelet/ultraviolet		 v0.0.0-20260309091805-903bfd0cf188 \
-	github.com/charmbracelet/x/ansi			 v0.11.6 \
+	github.com/charmbracelet/ultraviolet		 v0.0.0-20261023060817-a45b7c86333f \
+	github.com/charmbracelet/x/ansi			 v0.11.9 \
 	github.com/charmbracelet/x/cellbuf		 v0.0.13 \
+	github.com/charmbracelet/x/conpty		 v0.2.0 \
 	github.com/charmbracelet/x/exp/charmtone	 v0.0.0-20260309091332-e8ca31595cc4 \
-	github.com/charmbracelet/x/exp/golden		 v0.0.0-20250806222409-83e3a29d542f \
+	github.com/charmbracelet/x/exp/golden		 v0.0.0-20251109135125-8916d276318f \
 	github.com/charmbracelet/x/exp/slice		 v0.0.0-20260309091332-e8ca31595cc4 \
 	github.com/charmbracelet/x/term			 v0.2.2 \
 	github.com/charmbracelet/x/termios		 v0.1.1 \
 	github.com/charmbracelet/x/windows		 v0.2.2 \
+	github.com/charmbracelet/x/xpty			 v0.1.4 \
 	github.com/cli/browser				 v1.3.0 \
 	github.com/cli/go-gh/v2				 v2.13.0 \
 	github.com/cli/safeexec				 v1.0.1 \
@@ -44,7 +48,7 @@ MODGO_MODULES =	\
 	github.com/clipperhouse/stringish		 v0.1.1 \
 	github.com/clipperhouse/uax29/v2		 v2.7.0 \
 	github.com/cpuguy83/go-md2man/v2		 v2.0.6 \
-	github.com/creack/pty				 v1.1.9 \
+	github.com/creack/pty				 v1.1.24 \
 	github.com/davecgh/go-spew			 v1.1.1 \
 	github.com/dlclark/regexp2			 v1.11.5 \
 	github.com/dlvhdr/x/gh-checks			 v0.4.0 \
@@ -64,6 +68,7 @@ MODGO_MODULES =	\
 	github.com/godbus/dbus/v5			 v5.2.2 \
 	github.com/golang/protobuf			 v1.5.3 \
 	github.com/google/go-cmp			 v0.7.0 \
+	github.com/google/jsonschema-go			 v0.4.3 \
 	github.com/google/shlex				 v0.0.0-20191202100458-e7afc7fbc510 \
 	github.com/google/uuid				 v1.6.0 \
 	github.com/gorilla/css				 v1.0.1 \
@@ -86,10 +91,10 @@ MODGO_MODULES =	\
 	github.com/leaanthony/go-ansi-parser		 v1.6.1 \
 	github.com/leodido/go-urn			 v1.4.0 \
 	github.com/lrstanley/bubblezone/v2		 v2.0.0 \
-	github.com/lucasb-eyer/go-colorful		 v1.3.0 \
+	github.com/lucasb-eyer/go-colorful		 v1.4.1 \
 	github.com/mattn/go-colorable			 v0.1.13 \
 	github.com/mattn/go-isatty			 v0.0.20 \
-	github.com/mattn/go-runewidth			 v0.0.21 \
+	github.com/mattn/go-runewidth			 v0.0.31 \
 	github.com/mcuadros/go-version			 v0.0.0-20190830083331-035f6764e8d2 \
 	github.com/mgutz/ansi				 v0.0.0-20200706080929-d51e80ef957d \
 	github.com/microcosm-cc/bluemonday		 v1.0.27 \
@@ -121,20 +126,21 @@ MODGO_MODULES =	\
 	github.com/stretchr/testify			 v1.11.1 \
 	github.com/tadvi/systray			 v0.0.0-20190226123456-11a2b8fa57af \
 	github.com/thlib/go-timezone-local		 v0.0.7 \
-	github.com/xo/terminfo				 v0.0.0-20220910002029-abceb7e1c41e \
+	github.com/xo/terminfo				 v1.3.1 \
 	github.com/yuin/goldmark			 v1.7.16 \
 	github.com/yuin/goldmark-emoji			 v1.0.6 \
 	go.yaml.in/yaml/v3				 v3.0.4 \
 	golang.org/x/crypto				 v0.48.0 \
 	golang.org/x/exp				 v0.0.0-20260218203240-3dfff04db8fa \
-	golang.org/x/mod				 v0.33.0 \
+	golang.org/x/image				 v0.48.0 \
+	golang.org/x/mod				 v0.42.0 \
 	golang.org/x/net				 v0.51.0 \
 	golang.org/x/oauth2				 v0.15.0 \
-	golang.org/x/sync				 v0.20.0 \
-	golang.org/x/sys				 v0.42.0 \
+	golang.org/x/sync				 v0.25.0 \
+	golang.org/x/sys				 v0.50.0 \
 	golang.org/x/term				 v0.40.0 \
-	golang.org/x/text				 v0.34.0 \
-	golang.org/x/tools				 v0.42.0 \
+	golang.org/x/text				 v0.44.0 \
+	golang.org/x/tools				 v0.52.0 \
 	golang.org/x/tools/go/expect			 v0.1.1-deprecated \
 	golang.org/x/tools/go/packages/packagestest	 v0.1.1-deprecated \
 	google.golang.org/appengine			 v1.6.7 \
@@ -153,17 +159,21 @@ MODGO_MODFILES =	\
 	github.com/aymanbagabas/go-udiff		 v0.2.0 \
 	github.com/aymanbagabas/go-udiff		 v0.3.1 \
 	github.com/aymanbagabas/go-udiff		 v0.4.0 \
+	github.com/aymanbagabas/go-udiff		 v0.4.1 \
 	github.com/charmbracelet/colorprofile		 v0.2.3-0.20250311203215-f60798e515dc \
 	github.com/charmbracelet/colorprofile		 v0.3.3 \
-	github.com/charmbracelet/colorprofile		 v0.4.1 \
+	github.com/charmbracelet/colorprofile		 v0.4.2 \
 	github.com/charmbracelet/ultraviolet		 v0.0.0-20251106190538-99ea45596692 \
 	github.com/charmbracelet/ultraviolet		 v0.0.0-20251205161215-1948445e3318 \
 	github.com/charmbracelet/ultraviolet		 v0.0.0-20260205113103-524a6607adb8 \
 	github.com/charmbracelet/ultraviolet		 v0.0.0-20260223171050-89c142e4aa73 \
+	github.com/charmbracelet/ultraviolet		 v0.0.0-20261008173134-6b8d4baf91b4 \
 	github.com/charmbracelet/x/ansi			 v0.11.0 \
+	github.com/charmbracelet/x/ansi			 v0.11.6 \
 	github.com/charmbracelet/x/ansi			 v0.8.0 \
 	github.com/charmbracelet/x/exp/charmtone	 v0.0.0-20250603201427-c31516f43444 \
 	github.com/charmbracelet/x/exp/golden		 v0.0.0-20241212170349-ad4b7ae0f25f \
+	github.com/charmbracelet/x/exp/golden		 v0.0.0-20250806222409-83e3a29d542f \
 	github.com/charmbracelet/x/exp/slice		 v0.0.0-20250327172914-2fdc97757edf \
 	github.com/charmbracelet/x/term			 v0.2.1 \
 	github.com/cli/safeexec				 v1.0.0 \
@@ -172,6 +182,7 @@ MODGO_MODFILES =	\
 	github.com/clipperhouse/uax29/v2		 v2.2.0 \
 	github.com/clipperhouse/uax29/v2		 v2.3.0 \
 	github.com/clipperhouse/uax29/v2		 v2.5.0 \
+	github.com/creack/pty				 v1.1.9 \
 	github.com/davecgh/go-spew			 v1.1.0 \
 	github.com/dlclark/regexp2			 v1.11.0 \
 	github.com/gabriel-vasile/mimetype		 v1.4.12 \
@@ -183,9 +194,12 @@ MODGO_MODFILES =	\
 	github.com/henvic/httpretty			 v0.0.6 \
 	github.com/kr/pretty				 v0.2.1 \
 	github.com/lucasb-eyer/go-colorful		 v1.2.0 \
+	github.com/lucasb-eyer/go-colorful		 v1.3.0 \
 	github.com/mattn/go-runewidth			 v0.0.16 \
 	github.com/mattn/go-runewidth			 v0.0.19 \
 	github.com/mattn/go-runewidth			 v0.0.20 \
+	github.com/mattn/go-runewidth			 v0.0.27 \
+	github.com/mattn/go-runewidth			 v0.0.30 \
 	github.com/mcuadros/go-version			 v0.0.0-20190308113854-92cdf37c5b75 \
 	github.com/muesli/mango				 v0.1.0 \
 	github.com/muesli/mango-cobra			 v1.2.0 \
@@ -206,15 +220,16 @@ MODGO_MODFILES =	\
 	github.com/stretchr/testify			 v1.8.0 \
 	github.com/stretchr/testify			 v1.8.4 \
 	github.com/thlib/go-timezone-local		 v0.0.0-20210907160436-ef149e42d28e \
+	github.com/xo/terminfo				 v0.0.0-20220910002029-abceb7e1c41e \
+	github.com/xo/terminfo				 v1.0.0 \
 	github.com/yuin/goldmark			 v1.7.10 \
 	github.com/yuin/goldmark			 v1.7.8 \
 	github.com/yuin/goldmark-emoji			 v1.0.5 \
 	go.yaml.in/yaml/v3				 v3.0.3 \
 	golang.org/x/crypto				 v0.36.0 \
 	golang.org/x/crypto				 v0.46.0 \
-	golang.org/x/exp				 v0.0.0-20220909182711-5c715a9e8561 \
 	golang.org/x/exp				 v0.0.0-20231006140011-7918f672742d \
-	golang.org/x/mod				 v0.32.0 \
+	golang.org/x/mod				 v0.33.0 \
 	golang.org/x/net				 v0.19.0 \
 	golang.org/x/net				 v0.26.0 \
 	golang.org/x/net				 v0.38.0 \
@@ -223,6 +238,7 @@ MODGO_MODFILES =	\
 	golang.org/x/sync				 v0.17.0 \
 	golang.org/x/sync				 v0.18.0 \
 	golang.org/x/sync				 v0.19.0 \
+	golang.org/x/sync				 v0.22.0 \
 	golang.org/x/sync				 v0.4.0 \
 	golang.org/x/sys				 v0.0.0-20210831042530-f4d43177bf5e \
 	golang.org/x/sys				 v0.0.0-20220204135822-1c1b9b1eba6a \
@@ -237,17 +253,20 @@ MODGO_MODFILES =	\
 	golang.org/x/sys				 v0.34.0 \
 	golang.org/x/sys				 v0.36.0 \
 	golang.org/x/sys				 v0.37.0 \
+	golang.org/x/sys				 v0.38.0 \
 	golang.org/x/sys				 v0.39.0 \
-	golang.org/x/sys				 v0.40.0 \
 	golang.org/x/sys				 v0.41.0 \
+	golang.org/x/sys				 v0.42.0 \
+	golang.org/x/sys				 v0.47.0 \
 	golang.org/x/sys				 v0.6.0 \
 	golang.org/x/term				 v0.30.0 \
 	golang.org/x/text				 v0.23.0 \
 	golang.org/x/text				 v0.24.0 \
 	golang.org/x/text				 v0.3.8 \
 	golang.org/x/text				 v0.32.0 \
+	golang.org/x/text				 v0.34.0 \
 	golang.org/x/tools				 v0.14.0 \
-	golang.org/x/tools				 v0.41.0 \
+	golang.org/x/tools				 v0.42.0 \
 	gopkg.in/check.v1				 v0.0.0-20161208181325-20d25e280405 \
 	gopkg.in/check.v1				 v1.0.0-20180628173108-788fd7840127 \
 	gopkg.in/yaml.v3				 v3.0.0-20200313102051-9f266ea9e77c
