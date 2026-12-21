@@ -13,7 +13,9 @@ WANTLIB += c curses m
 
 BUILD_DEPENDS +=	misc/findutils
 
-MAKE_FLAGS =		GAMES_DIR=${TRUEPREFIX}/bin MAN_DIR=${TRUEPREFIX}/man/man6 
+MAKE_FLAGS +=		GAMES_DIR=${PREFIX}/bin \
+			MAN_DIR=${PREFIX}/man/man6 \
+			SCORES_DIR=${PREFIX}/share/nbsdgames
 
 USE_GMAKE =		Yes
 
@@ -23,5 +25,6 @@ pre-configure:
 	ln -fs ${LOCALBASE}/bin/gfind ${WRKDIR}/bin/find
 
 ALL_TARGET =		all
+INSTALL_TARGET =	install scorefiles manpages
 
 .include <bsd.port.mk>

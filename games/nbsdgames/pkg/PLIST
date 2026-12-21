@@ -21,3 +21,32 @@
 @bin bin/sudoku
 @bin bin/trsr
 @bin bin/tugow
+@man man/man6/nbsdgames-battleship.6
+@man man/man6/nbsdgames-checkers.6
+@man man/man6/nbsdgames-darrt.6
+@man man/man6/nbsdgames-fifteen.6
+@man man/man6/nbsdgames-fisher.6
+@man man/man6/nbsdgames-jewels.6
+@man man/man6/nbsdgames-memoblocks.6
+@man man/man6/nbsdgames-miketron.6
+@man man/man6/nbsdgames-mines.6
+@man man/man6/nbsdgames-muncher.6
+@man man/man6/nbsdgames-pipes.6
+@man man/man6/nbsdgames-rabbithole.6
+@man man/man6/nbsdgames-redsquare.6
+@man man/man6/nbsdgames-reversi.6
+@man man/man6/nbsdgames-snakeduel.6
+@man man/man6/nbsdgames-sos.6
+@man man/man6/nbsdgames-sudoku.6
+share/nbsdgames/
+share/nbsdgames/darrt_scores
+share/nbsdgames/fisher_scores
+share/nbsdgames/jewels_scores
+share/nbsdgames/miketron_scores
+share/nbsdgames/muncher_scores
+share/nbsdgames/pipes_scores
+share/nbsdgames/redsquare_scores
+share/nbsdgames/revenge_scores
+share/nbsdgames/scissor_scores
+share/nbsdgames/sjump_scores
+share/nbsdgames/tugow_scores
