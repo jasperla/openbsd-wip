@@ -5,9 +5,7 @@ COMMENT =	efficient AI coding agent extendable by Lua plugins
 
 GH_ACCOUNT =	tontinton
 GH_PROJECT =	maki
-GH_TAGNAME =	v0.7.4
-
-REVISION =	0
+GH_TAGNAME =	v0.8.0
 
 # Rust crates downloaded via git
 CROSSTERM =	94ed7154e35d24a2f643c61760e1eb05b8ca9e63
@@ -31,12 +29,20 @@ MODULES =	devel/cargo
 
 CONFIGURE_STYLE =	cargo
 
-RUN_DEPENDS =	shells/bash
+RUN_DEPENDS =		shells/bash
+
+# Don't use system lib for zstd
+# Otherwise issue with tree-sitter system lib (no support for WASM needed by maki)
+MODCARGO_CRATES_KEEP +=	zstd-sys
 
 SEPARATE_BUILD=	Yes
 
 # Disable self update/rollback
 MAKE_ENV +=	MAKI_DISABLE_UPDATE=1
+
+# Remove workaround for build with 'no-execute-only'
+post-extract:
+	rm ${WRKSRC}/build.rs
 
 # Build with profile for Fat LTO: made the UI hot paths about 8% faster and the
 # binary 8% smaller
