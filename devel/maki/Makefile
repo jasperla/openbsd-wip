@@ -5,7 +5,7 @@ COMMENT =	efficient AI coding agent extendable by Lua plugins
 
 GH_ACCOUNT =	tontinton
 GH_PROJECT =	maki
-GH_TAGNAME =	v0.8.0
+GH_TAGNAME =	v0.8.1
 
 # Rust crates downloaded via git
 CROSSTERM =	94ed7154e35d24a2f643c61760e1eb05b8ca9e63
