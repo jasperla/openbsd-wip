@@ -3,7 +3,7 @@ For naming test builds:
 Index: src/gui/qt6-qml/pokerth.qml
 --- src/gui/qt6-qml/pokerth.qml.orig
 +++ src/gui/qt6-qml/pokerth.qml
-@@ -222,7 +222,7 @@ ApplicationWindow {
+@@ -229,7 +229,7 @@ ApplicationWindow {
      minimumHeight: Config.Responsive.isMobile ? 0 : 600
      // TRY to center the window, doesn't work on my Ubuntu but should work on other platforms.
      visible: true
