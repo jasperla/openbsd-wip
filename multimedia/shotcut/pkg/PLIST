@@ -2,6 +2,7 @@
 @so lib/libCuteLogger.so
 @man man/man1/shotcut.1
 share/applications/org.shotcut.Shotcut.desktop
+share/doc/pkg-readmes/${PKGSTEM}
 share/icons/hicolor/128x128/apps/org.shotcut.Shotcut.png
 share/icons/hicolor/64x64/apps/org.shotcut.Shotcut.png
 share/metainfo/
