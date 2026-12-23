@@ -4,8 +4,8 @@ COMMENT =	video editor
 
 V =		26.11.15
 
-DIST_TUPLE =	github mltframework shotcut 9329691416d128086db8b6a8701ef55f363e1800 .
-PKGNAME =	shotcut-${V}pl20261215
+DIST_TUPLE =	github mltframework shotcut 0aa8d786f0e5e5b3f705603b0735385b9494a55a .
+PKGNAME =	shotcut-${V}pl20261223
 
 CATEGORIES =	multimedia
 
@@ -34,6 +34,7 @@ RUN_DEPENDS =		audio/jack \
 			devel/sdl2 \
 			misc/shared-mime-info \
 			multimedia/mlt7,-gpl2 \
+			multimedia/pipewire/pipewire,-main \
 			x11/gtk+4,-guic \
 			x11/qt6/qtwebsockets
 

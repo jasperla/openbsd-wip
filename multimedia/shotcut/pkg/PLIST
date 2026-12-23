@@ -1574,6 +1574,7 @@ share/shotcut/qml/filters/crop_circle/meta.qml
 share/shotcut/qml/filters/crop_circle/meta_vulkan.qml
 share/shotcut/qml/filters/crop_circle/ui.qml
 share/shotcut/qml/filters/crop_circle/ui_vulkan.qml
+share/shotcut/qml/filters/crop_circle/vui.qml
 share/shotcut/qml/filters/crop_rectangle/
 share/shotcut/qml/filters/crop_rectangle/icon.webp
 share/shotcut/qml/filters/crop_rectangle/meta.qml
@@ -1843,6 +1844,10 @@ share/shotcut/qml/filters/posterize/
 share/shotcut/qml/filters/posterize/icon.webp
 share/shotcut/qml/filters/posterize/meta.qml
 share/shotcut/qml/filters/posterize/ui.qml
+share/shotcut/qml/filters/qtblend/
+share/shotcut/qml/filters/qtblend/meta.qml
+share/shotcut/qml/filters/qtblend/ui.qml
+share/shotcut/qml/filters/qtblend/vui.qml
 share/shotcut/qml/filters/reflect/
 share/shotcut/qml/filters/reflect/icon.webp
 share/shotcut/qml/filters/reflect/meta.qml
@@ -1874,6 +1879,9 @@ share/shotcut/qml/filters/saturation/ui_movit.qml
 share/shotcut/qml/filters/scanlines/
 share/shotcut/qml/filters/scanlines/icon.webp
 share/shotcut/qml/filters/scanlines/meta.qml
+share/shotcut/qml/filters/sdr_to_hdr/
+share/shotcut/qml/filters/sdr_to_hdr/meta.qml
+share/shotcut/qml/filters/sdr_to_hdr/ui.qml
 share/shotcut/qml/filters/select0r/
 share/shotcut/qml/filters/select0r/icon.webp
 share/shotcut/qml/filters/select0r/meta.qml
@@ -2045,13 +2053,14 @@ share/shotcut/qml/modules/Shotcut/Controls/Number2D.qml
 share/shotcut/qml/modules/Shotcut/Controls/PointHandles.qml
 share/shotcut/qml/modules/Shotcut/Controls/PointsVui.qml
 share/shotcut/qml/modules/Shotcut/Controls/Preset.qml
+share/shotcut/qml/modules/Shotcut/Controls/RectFilterVui.qml
+share/shotcut/qml/modules/Shotcut/Controls/RectZoom.js
 share/shotcut/qml/modules/Shotcut/Controls/RectangleControl.qml
 share/shotcut/qml/modules/Shotcut/Controls/RectangleVui.qml
 share/shotcut/qml/modules/Shotcut/Controls/SaveDefaultButton.qml
 share/shotcut/qml/modules/Shotcut/Controls/SimplePropertyUI.qml
 share/shotcut/qml/modules/Shotcut/Controls/SliderSpinner.qml
 share/shotcut/qml/modules/Shotcut/Controls/TextFilterUi.qml
-share/shotcut/qml/modules/Shotcut/Controls/TextFilterVui.qml
 share/shotcut/qml/modules/Shotcut/Controls/TimeSpinner.qml
 share/shotcut/qml/modules/Shotcut/Controls/TipBox.qml
 share/shotcut/qml/modules/Shotcut/Controls/ToggleButton.qml
