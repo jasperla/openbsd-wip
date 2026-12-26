@@ -2,10 +2,10 @@ USE_WXNEEDED =	Yes
 
 COMMENT =	video editor
 
-V =		26.11.15
+V =		26.12.26
 
-DIST_TUPLE =	github mltframework shotcut 0aa8d786f0e5e5b3f705603b0735385b9494a55a .
-PKGNAME =	shotcut-${V}pl20261223
+DIST_TUPLE =	github mltframework shotcut v${V} .
+PKGNAME =	shotcut-${V}
 
 CATEGORIES =	multimedia
 
