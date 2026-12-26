@@ -7,7 +7,7 @@ Index: src/gui/qt6-qml/pokerth.qml
      minimumHeight: Config.Responsive.isMobile ? 0 : 600
      // TRY to center the window, doesn't work on my Ubuntu but should work on other platforms.
      visible: true
--    title: qsTr("PokerTH - v2.1.12")
+-    title: qsTr("PokerTH - v2.2.0")
 +    title: qsTr("${FULLPKGNAME}")
  
      // Android hardware back button: intercept close and navigate back instead
