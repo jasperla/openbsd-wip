@@ -1,10 +1,10 @@
-asset:  retransmission-4.2.0-dev+rf739ea15ce-nightly.20261227.tar.xz
+asset:  retransmission-4.2.0-dev+r6a62ab3378-nightly.20261227.tar.xz
 
 COMMENT-main=	fork of net/transmission
 COMMENT-gtk=	fork of net/transmission with GTK interfaces
 COMMENT-qt=	fork of net/transmission with Qt interface
 
-REV=		rf739ea15ce
+REV=		r6a62ab3378
 DATE=		20261227
 DISTNAME=	retransmission-4.2.0-dev+${REV}-nightly.${DATE}
 FOLDER=		retransmission-4.2.0-dev+${REV}
@@ -57,7 +57,7 @@ COMPILER =	base-clang ports-gcc
 
 .include <bsd.port.arch.mk>
 
-WANTLIB-main += ${COMPILER_LIBCXX} GL archive c crypto curl intl m
+WANTLIB-main += ${COMPILER_LIBCXX} archive c crypto curl intl m
 WANTLIB-main += miniupnpc natpmp psl simdutf ssl z
 
 WANTLIB-gtk += ${COMPILER_LIBCXX} archive atk-1.0 atkmm-1.6 c cairo
