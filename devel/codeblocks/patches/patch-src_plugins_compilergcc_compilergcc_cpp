@@ -12,26 +12,26 @@ Index: src/plugins/compilergcc/compilergcc.cpp
      static const wxString strSLASH("/");
      static const wxString strSPACE(" ");
      static const wxString strQUOTE(platform::windows ? "\"" : "'");
-@@ -1898,8 +1898,7 @@ int CompilerGCC::RunSingleFile(const wxString& filenam
+@@ -1908,8 +1908,7 @@ int CompilerGCC::RunSingleFile(const wxString& filenam
+         cmd << term << strSPACE;
+     }
  
-     wxString baseDir = ConfigManager::GetExecutableFolder();
-     wxString crunnStr = strQUOTE + baseDir + strSLASH + strCONSOLE_RUNNER + strQUOTE;
 -    if ( wxFileExists(baseDir + strSLASH + strCONSOLE_RUNNER) )
 -        command << crunnStr << strSPACE;
-+        command << strCONSOLE_RUNNER << strSPACE;
++    command << strCONSOLE_RUNNER << strSPACE;
+     command << execStr << strSPACE;
  
-     if (!command.Replace("$SCRIPT", exe_filename))
-         command << strQUOTE << exe_filename << strQUOTE; // if they didn't specify $SCRIPT, append:
-@@ -2052,7 +2051,7 @@ int CompilerGCC::Run(ProjectBuildTarget* target)
-                     : EscapeSpaces(m_CdRun);
-     wxString crunnStr = platform::windows
-                       ? strQUOTE + baseDir + strSLASH + strCONSOLE_RUNNER + strQUOTE
--                      : EscapeSpaces(baseDir + strSLASH + strCONSOLE_RUNNER);
-+                      : EscapeSpaces(strCONSOLE_RUNNER);
-     wxString hostapStr = platform::windows
-                        ? strQUOTE + target->GetHostApplication() + strQUOTE
-                        : EscapeSpaces(target->GetHostApplication());
-@@ -2090,8 +2089,6 @@ int CompilerGCC::Run(ProjectBuildTarget* target)
+     if ( !cmd.Replace(_T("$SCRIPT"), command) )
+@@ -2054,7 +2053,7 @@ int CompilerGCC::Run(ProjectBuildTarget* target)
+ 
+     wxString titleStr  = strQuoteIfNeeded(m_pProject->GetTitle());
+     wxString dirStr    = strQuoteIfNeeded(m_CdRun);
+-    wxString crunnStr  = strQuoteIfNeeded(baseDir + strSLASH + strCONSOLE_RUNNER);
++    wxString crunnStr  = strQuoteIfNeeded(strCONSOLE_RUNNER);
+     wxString hostapStr = strQuoteIfNeeded(target->GetHostApplication());
+     wxString execStr   = strQuoteIfNeeded(f.GetFullPath());
+ 
+@@ -2087,8 +2086,6 @@ int CompilerGCC::Run(ProjectBuildTarget* target)
  
          if (target->GetUseConsoleRunner())
          {
@@ -40,7 +40,7 @@ Index: src/plugins/compilergcc/compilergcc.cpp
                  command << crunnStr << strSPACE;
  
                  if (!platform::windows)
-@@ -2103,7 +2100,6 @@ int CompilerGCC::Run(ProjectBuildTarget* target)
+@@ -2100,7 +2097,6 @@ int CompilerGCC::Run(ProjectBuildTarget* target)
                      QuoteStringIfNeeded(strLinkerPath);
                      command << strLinkerPath << strSPACE;
                  }
