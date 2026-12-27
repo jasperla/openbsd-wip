@@ -10,18 +10,18 @@
 @mode
 @owner
 @group
-@bin bin/transmission-cli
-@bin bin/transmission-create
-@bin bin/transmission-daemon
-@bin bin/transmission-edit
-@bin bin/transmission-remote
-@bin bin/transmission-show
-@man man/man1/transmission-cli.1
-@man man/man1/transmission-create.1
-@man man/man1/transmission-daemon.1
-@man man/man1/transmission-edit.1
-@man man/man1/transmission-remote.1
-@man man/man1/transmission-show.1
+@bin bin/retransmission-cli
+@bin bin/retransmission-create
+@bin bin/retransmission-daemon
+@bin bin/retransmission-edit
+@bin bin/retransmission-remote
+@bin bin/retransmission-show
+@man man/man1/retransmission-cli.1
+@man man/man1/retransmission-create.1
+@man man/man1/retransmission-daemon.1
+@man man/man1/retransmission-edit.1
+@man man/man1/retransmission-remote.1
+@man man/man1/retransmission-show.1
 @comment share/applications/
 share/doc/pkg-readmes/${PKGSTEM}
 share/doc/retransmission/
@@ -87,15 +87,17 @@ share/examples/login.conf.d/retransmisison_daemon
 @comment share/icons/hicolor/symbolic/apps/
 share/retransmission/
 share/retransmission/public_html/
+share/retransmission/public_html/app.css
+share/retransmission/public_html/app.css.LEGAL.txt
+share/retransmission/public_html/app.css.map
+share/retransmission/public_html/app.js
+share/retransmission/public_html/app.js.LEGAL.txt
 share/retransmission/public_html/images/
 share/retransmission/public_html/images/apple-touch-icon.png
 share/retransmission/public_html/images/favicon.ico
 share/retransmission/public_html/images/favicon.svg
 share/retransmission/public_html/index.html
-share/retransmission/public_html/transmission-app.css
-share/retransmission/public_html/transmission-app.css.LEGAL.txt
-share/retransmission/public_html/transmission-app.css.map
-share/retransmission/public_html/transmission-app.js
-share/retransmission/public_html/transmission-app.js.LEGAL.txt
-@comment remove from -main:
-@comment share/retransmission/translations/
+@comment move from -main:
+@comment share/retransmission/translations/ -> -qt
+@comment and share/locale/ -> -gtk
+@comment remove any trailing @tag from -main

@@ -1,13 +1,13 @@
-asset:  transmission-4.2.0-dev+rbfe3735fc4-nightly.20261224.tar.xz
+asset:  retransmission-4.2.0-dev+rf739ea15ce-nightly.20261227.tar.xz
 
 COMMENT-main=	fork of net/transmission
 COMMENT-gtk=	fork of net/transmission with GTK interfaces
 COMMENT-qt=	fork of net/transmission with Qt interface
 
-REV=		rbfe3735fc4
-DATE=		20261224
-DISTNAME=	transmission-4.2.0-dev+${REV}-nightly.${DATE}
-FOLDER=		transmission-4.2.0-dev+${REV}
+REV=		rf739ea15ce
+DATE=		20261227
+DISTNAME=	retransmission-4.2.0-dev+${REV}-nightly.${DATE}
+FOLDER=		retransmission-4.2.0-dev+${REV}
 
 SITES=		https://github.com/retransmission/retransmission/releases/download/nightly/
 SITES+=		https://jggimi.net/distfiles/
@@ -45,8 +45,6 @@ HOMEPAGE=	https://retransmission.org/
 
 MAINTAINER=	Josh Grosse <josh@jggimi.net>
 
-DEBUG_PACKAGES=${BUILD_PACKAGES}
-
 # GPLv2+
 PERMIT_PACKAGE=	Yes
 
@@ -59,8 +57,8 @@ COMPILER =	base-clang ports-gcc
 
 .include <bsd.port.arch.mk>
 
-WANTLIB-main += ${COMPILER_LIBCXX} archive c crypto curl intl m miniupnpc
-WANTLIB-main += natpmp psl simdutf ssl z
+WANTLIB-main += ${COMPILER_LIBCXX} GL archive c crypto curl intl m
+WANTLIB-main += miniupnpc natpmp psl simdutf ssl z
 
 WANTLIB-gtk += ${COMPILER_LIBCXX} archive atk-1.0 atkmm-1.6 c cairo
 WANTLIB-gtk += cairo-gobject cairomm-1.0 crypto curl gdk-3 gdk_pixbuf-2.0
