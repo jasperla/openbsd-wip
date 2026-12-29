@@ -1608,6 +1608,12 @@ share/codeblocks/templates/wizard/sdl2/files/main.cpp
 share/codeblocks/templates/wizard/sdl2/logo.png
 share/codeblocks/templates/wizard/sdl2/wizard.png
 share/codeblocks/templates/wizard/sdl2/wizard.script
+share/codeblocks/templates/wizard/sdl3/
+share/codeblocks/templates/wizard/sdl3/files/
+share/codeblocks/templates/wizard/sdl3/files/main.cpp
+share/codeblocks/templates/wizard/sdl3/logo.png
+share/codeblocks/templates/wizard/sdl3/wizard.png
+share/codeblocks/templates/wizard/sdl3/wizard.script
 share/codeblocks/templates/wizard/sfml/
 share/codeblocks/templates/wizard/sfml/logo.png
 share/codeblocks/templates/wizard/sfml/sfml1/
