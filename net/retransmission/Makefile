@@ -1,11 +1,11 @@
-asset:  retransmission-4.2.0-dev+re383cd2942-nightly.20261228.tar.xz
+asset:  retransmission-4.2.0-dev+r86b8385f56-nightly.20261229.tar.xz
 
 COMMENT-main=	fork of net/transmission
 COMMENT-gtk=	fork of net/transmission with GTK interfaces
 COMMENT-qt=	fork of net/transmission with Qt interface
 
-REV=		re383cd2942
-DATE=		20261228
+REV=		r86b8385f56
+DATE=		20261229
 DISTNAME=	retransmission-4.2.0-dev+${REV}-nightly.${DATE}
 FOLDER=		retransmission-4.2.0-dev+${REV}
 
