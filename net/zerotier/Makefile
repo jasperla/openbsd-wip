@@ -2,7 +2,9 @@ COMMENT =	smart ethernet switch for earth
 
 GH_ACCOUNT =	zerotier
 GH_PROJECT =	ZeroTierOne
-GH_TAGNAME =	1.8.9
+GH_TAGNAME =	1.16.2
+
+PKGNAME =	${GH_ACCOUNT}-${GH_TAGNAME}
 
 CATEGORIES =	net
 
