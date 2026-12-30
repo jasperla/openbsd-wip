@@ -77,7 +77,7 @@ share/doc/retransmission/news/news-5.0.0-draft.md
 share/doc/retransmission/rpc-spec.md
 share/doc/retransmission/send-email-when-torrent-done.sh
 share/examples/login.conf.d/retransmisison_daemon
-@sample /etc/login.conf.d/retransmisison_daemon
+@sample ${SYSCONFDIR}/login.conf.d/retransmisison_daemon
 @comment remove from -main:
 @comment share/icons/
 @comment share/icons/hicolor/
