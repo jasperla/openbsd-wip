@@ -1,0 +1,15 @@
+Like FreeBSD, OpenBSD doesn't include getauxval() in glibc. It's
+needed on ARM64. Piggyback on FreeBSD' function shim.
+
+Index: node/Utils.cpp
+--- node/Utils.cpp.orig
++++ node/Utils.cpp
+@@ -54,7 +54,7 @@
+ #include <sys/auxv.h>
+ #endif
+
+-#if defined(__FreeBSD__)
++#if defined(__FreeBSD__) || defined(__OpenBSD__)
+ #include <elf.h>
+ #include <sys/auxv.h>
+ static inline long getauxval(int caps)
